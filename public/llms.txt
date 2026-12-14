@@ -11,7 +11,7 @@
 - Retos 1 contra 1: retas a alguien a superar tu entreno y eliges el plazo.
 - Coach: respondes unas preguntas (objetivo, días, equipo) y arma un programa. Verlo es gratis; guardarlo es de Repp Pro. No usa un modelo de lenguaje.
 - Feed para compartir tus entrenos con fotos y video.
-- Planes de entrenadores: si tu entrenador usa Repp Coach (https://reppcoach.com), su plan te aparece en la app.
+- Planes de entrenadores: si tu entrenador usa Repp Coach (https://reppcoach.com), te invita y, cuando aceptas, su plan te aparece en la app.
 
 ## Gratis y Repp Pro
 

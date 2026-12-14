@@ -41,9 +41,8 @@ export default function Features({ lang }) {
           cta={
             <ul className="flex flex-wrap gap-1" aria-label={f('ranks.tiers')}>
               {RANK_TIERS.map((tier) => (
-                <li key={tier.id} title={tier.name}>
-                  <RankGem tier={tier} size={30} />
-                  <span className="sr-only">{tier.name}</span>
+                <li key={tier.id}>
+                  <RankGem tier={tier} lang={lang} />
                 </li>
               ))}
             </ul>
