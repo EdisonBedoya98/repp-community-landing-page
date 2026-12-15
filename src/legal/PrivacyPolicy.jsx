@@ -32,6 +32,17 @@ export default function PrivacyPolicy() {
       <h3>{t("section1.sub4Heading")}</h3>
       <RichP html={t("section1.sub4Body")} />
 
+      {/* Repp Run (ubicación) y Apple Salud / Health Connect: Play y Apple revisan que
+          la política nombre lo que se lee de Salud. Esta página la abre el diálogo de
+          permisos de Health Connect (HealthPermissionsRationaleActivity de la app). */}
+      <h3>{t("section1.sub5Heading")}</h3>
+      <RichP html={t("section1.sub5Body")} />
+      <RichList items={tArr("section1.sub5List")} />
+
+      <h3>{t("section1.sub6Heading")}</h3>
+      <RichP html={t("section1.sub6Body")} />
+      <RichList items={tArr("section1.sub6List")} />
+
       <h2>{t("section2.heading")}</h2>
       <RichP html={t("section2.body")} />
       <RichList items={tArr("section2.list")} />
